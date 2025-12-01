@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #0f1f2b;
+  --rexall-teal: #007681;
+  --rexall-teal-dark: #00535f;
+  --rexall-cream: #f6fbfb;
+  --surface: #ffffff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at 20% 20%, rgba(0, 118, 129, 0.08), transparent 45%),
+    radial-gradient(circle at 80% 0%, rgba(0, 83, 95, 0.08), transparent 40%),
+    var(--rexall-cream);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(15, 31, 43, 0.06);
+  box-shadow:
+    0 20px 45px rgba(15, 31, 43, 0.08),
+    0 8px 20px rgba(0, 118, 129, 0.05);
+  border-radius: 1.5rem;
+}
+
+.gradient-pill {
+  background: linear-gradient(120deg, rgba(0, 118, 129, 0.12), rgba(0, 83, 95, 0.12));
+  border: 1px solid rgba(0, 118, 129, 0.35);
+  color: var(--rexall-teal);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .shadow-soft-xl {
+    box-shadow:
+      0 35px 80px rgba(15, 31, 43, 0.08),
+      0 12px 24px rgba(0, 118, 129, 0.05);
+  }
+}
